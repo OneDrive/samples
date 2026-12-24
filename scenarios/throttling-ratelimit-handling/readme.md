@@ -176,7 +176,7 @@ try
 
     if (rateReset > -1)
     {
-        // Track when the current window get's reset
+        // Track when the current window gets reset
         _ = Interlocked.Exchange(ref nextReset, DateTime.UtcNow.Ticks + TimeSpan.FromSeconds(rateReset).Ticks);
     }
 }

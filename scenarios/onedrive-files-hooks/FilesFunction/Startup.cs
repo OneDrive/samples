@@ -38,7 +38,7 @@ namespace FilesFunction
                 options.UseSqlServer(config["ConnectionStrings:DefaultConnection"]));
 
             // Configure the dependency injection for IMsalAccountActivityStore to use a SQL Server to store the entity MsalAccountActivity.
-            // You might want to customize this class, or implement our own, with logic that fits your business need.
+            // You might want to customize this class, or implement your own, with logic that fits your business need.
             builder.Services.AddScoped<IMsalAccountActivityStore, SqlServerMsalAccountActivityStore>();
             #endregion
 

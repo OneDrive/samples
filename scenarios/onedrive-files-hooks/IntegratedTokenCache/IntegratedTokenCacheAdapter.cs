@@ -40,7 +40,7 @@ namespace IntegratedTokenCache
 
         protected override Task WriteCacheBytesAsync(string cacheKey, byte[] bytes)
         {
-            // get's the json representation of the token info stored in the cache, for debug purposes
+            // gets the json representation of the token info stored in the cache, for debug purposes
             // string jsonString = System.Text.Encoding.UTF8.GetString(bytes);
 
             return base.WriteCacheBytesAsync(cacheKey, bytes);

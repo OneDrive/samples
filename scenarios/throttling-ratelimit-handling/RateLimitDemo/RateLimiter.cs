@@ -118,7 +118,7 @@ namespace RateLimitDemo
         /// <summary>
         /// Checks for RateLimit headers and if so processes them
         /// </summary>
-        /// <param name="response">Respose from the HTTP request</param>
+        /// <param name="response">Response from the HTTP request</param>
         /// <param name="apiType">Type of API that we're possibly delaying (for logging purposes only)</param>
         internal void UpdateWindow(HttpResponseMessage response, string apiType)
         {
@@ -161,7 +161,7 @@ namespace RateLimitDemo
 
                     if (rateReset > -1)
                     {
-                        // Track when the current window get's reset
+                        // Track when the current window gets reset
                         _ = Interlocked.Exchange(ref nextReset, DateTime.UtcNow.Ticks + TimeSpan.FromSeconds(rateReset).Ticks);
                     }
                 }

@@ -129,7 +129,7 @@ namespace FilesFunction
                 {
                     /*
                      * If MsalUiRequiredException is thrown for an account, it means that a user interaction is required
-                     * thus the background worker wont be able to acquire a token silently for it.
+                     * thus the background worker won't be able to acquire a token silently for it.
                      * The user of that account will have to access the web app to perform this interaction.
                      * Examples that could cause this: MFA requirement, token expired or revoked, token cache deleted, etc
                      */
