@@ -19,7 +19,7 @@ namespace IntegratedTokenCache.Stores
             _dbContext = dbContext;
         }
 
-        // Retrieve MsalAccountActivites that happened before a certain time ago
+        // Retrieve MsalAccountActivities that happened before a certain time ago
         public async Task<IEnumerable<MsalAccountActivity>> GetMsalAccountActivitesSince(DateTime lastActivityDate)
         {
             return await _dbContext.MsalAccountActivities
@@ -36,7 +36,7 @@ namespace IntegratedTokenCache.Stores
                             .FirstOrDefaultAsync();
         }
 
-        // Retireve a specific user MsalAccountActivity
+        // Retrieve a specific user MsalAccountActivity
         public async Task<MsalAccountActivity> GetMsalAccountActivityForUser(string userPrincipalName)
         {
             return await _dbContext.MsalAccountActivities
@@ -126,7 +126,7 @@ namespace IntegratedTokenCache.Stores
             return cacheEntriesToRemove;
         }
 
-        // Insert a new MsalAccountActivity case it doesnt exist, otherwise update the existing entry
+        // Insert a new MsalAccountActivity if it doesn't exist, otherwise update the existing entry
         public async Task UpsertMsalAccountActivity(MsalAccountActivity msalAccountActivity)
         {
             if (_dbContext.MsalAccountActivities.Count(x => x.AccountCacheKey == msalAccountActivity.AccountCacheKey) != 0)

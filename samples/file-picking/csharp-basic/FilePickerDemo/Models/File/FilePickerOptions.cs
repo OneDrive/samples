@@ -33,7 +33,7 @@ namespace FilePickerDemo.Models.File
         public LocalizationConfiguration? Localization { get; set; }
 
         /// <summary>
-        /// Specified how many items may be picked
+        /// Specifies how many items may be picked
         /// </summary>
         public SelectionConfiguration? Selection { get; set; }
 

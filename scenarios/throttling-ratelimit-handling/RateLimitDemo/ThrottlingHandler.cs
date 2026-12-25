@@ -67,7 +67,7 @@ namespace RateLimitDemo
                 // Safety measure to not keep retrying forever
                 if (retryCount >= MaxRetries)
                 {
-                    throw new Exception($"{apiType} request reached it's max retry count of {retryCount}");
+                    throw new Exception($"{apiType} request reached its max retry count of {retryCount}");
                 }
 
                 // Prepare Delay task configured with the delay time from response's Retry-After header
@@ -140,7 +140,7 @@ namespace RateLimitDemo
         /// <param name="originalRequest">The previous <see cref="HttpRequestMessage"/> needs to be copy.</param>
         /// <returns>The <see cref="HttpRequestMessage"/>.</returns>
         /// <remarks>
-        /// Re-issue a new HTTP request with the previous request's headers and properities
+        /// Re-issue a new HTTP request with the previous request's headers and properties
         /// </remarks>
         internal static async Task<HttpRequestMessage> CloneAsync(HttpRequestMessage originalRequest)
         {

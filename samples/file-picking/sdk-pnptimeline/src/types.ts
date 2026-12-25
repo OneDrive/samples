@@ -11,7 +11,7 @@ export interface IFilePickerOptions {
      */
     typesAndSources?: ITypesAndSourcesConfiguration;
     /**
-     * Specified how many items may be picked.
+     * Specifies how many items may be picked.
      */
     selection?: ISelectionConfiguration;
     /**
